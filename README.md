@@ -27,3 +27,10 @@ src/
   index.css
   components/AboutUs.jsx
 ```
+
+## Paradise Nursery plant shop
+
+- `src/CartSlice.jsx` – Redux slice with the `addItem`, `removeItem` and `updateQuantity` reducers
+- `src/ProductList.jsx` – product listing page (3 categories, 6 plants each, Add to Cart, navbar with cart count)
+- `src/CartItem.jsx` – shopping cart page (quantity +/-, delete, per-item and total cost, Continue Shopping, Checkout)
+- `src/store.js` – Redux store
