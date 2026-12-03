@@ -1,23 +1,23 @@
 const company = {
-  name: "CodeCraftHub",
-  tagline: "Your Learning Management Platform",
+  name: "Paradise Nursery",
+  tagline: "Where Green Meets Serenity",
   founded: 2024,
   mission:
-    "To make high-quality tech education accessible, practical, and engaging for learners everywhere.",
+    "To bring the calm and beauty of nature into every home with healthy, easy-to-care-for houseplants.",
   vision:
-    "A world where anyone can learn to build software and grow a career in technology.",
+    "A greener world where every home and workplace is filled with thriving plants.",
   values: [
-    { title: "Learner First", text: "Every feature starts with what helps students succeed." },
-    { title: "Practical Skills", text: "Hands-on labs and real projects, not just theory." },
-    { title: "Open Community", text: "Learning is better when we share and support each other." },
+    { title: "Healthy Plants", text: "Every plant is carefully grown and checked before it reaches you." },
+    { title: "Sustainable Growing", text: "We use eco-friendly practices and reusable packaging." },
+    { title: "Plant Care Support", text: "Simple guidance so beginners and experts can both succeed." },
   ],
   stats: [
-    { label: "Courses", value: "50+" },
-    { label: "Learners", value: "10,000+" },
-    { label: "Instructors", value: "40+" },
+    { label: "Plant varieties", value: "50+" },
+    { label: "Happy customers", value: "10,000+" },
+    { label: "Plant experts", value: "20+" },
   ],
   contact: {
-    email: "support@codecrafthub.example",
+    email: "hello@paradisenursery.example",
     location: "Faisalabad, Pakistan",
   },
 };
@@ -29,9 +29,9 @@ export default function AboutUs() {
       <p className="tagline">{company.tagline}</p>
 
       <p>
-        {company.name} was founded in {company.founded} as a learning management
-        platform where students, instructors, and teams can learn, teach, and
-        track progress in one place.
+        {company.name} was founded in {company.founded} as an online plant shop
+        offering air-purifying, aromatic, and medicinal plants, delivered with
+        care instructions so every plant thrives in its new home.
       </p>
 
       <div className="grid two">
@@ -66,7 +66,7 @@ export default function AboutUs() {
 
       <h2>Contact Us</h2>
       <p>
-        {company.contact.location} ·{" "}
+        {company.contact.location} · {" "}
         <a href={`mailto:${company.contact.email}`}>{company.contact.email}</a>
       </p>
       <a className="btn-primary" href={`mailto:${company.contact.email}`}>
