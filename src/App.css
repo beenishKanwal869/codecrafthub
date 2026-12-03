@@ -40,6 +40,9 @@
   border-radius: 8px;
   font-weight: 700;
   text-decoration: none;
+  border: none;
+  font-size: 1rem;
+  cursor: pointer;
 }
 
 .get-started-button:hover {
