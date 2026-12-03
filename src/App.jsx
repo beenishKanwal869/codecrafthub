@@ -1,4 +1,5 @@
 import AboutUs from "./components/AboutUs.jsx";
+import LandingPage from "./components/LandingPage.jsx";
 
 export default function App() {
   return (
@@ -10,6 +11,7 @@ export default function App() {
         </nav>
       </header>
       <main>
+        <LandingPage />
         <AboutUs />
       </main>
       <footer className="site-footer">
